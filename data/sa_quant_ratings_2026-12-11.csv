@@ -1,0 +1,16 @@
+ticker,sa_rating,sa_score,sa_value,sa_growth,sa_profitability,sa_momentum,sa_revisions
+AAPL,Hold,3.45,F,F,A+,A-,D+
+MSFT,Hold,3.48,D-,C-,A+,B,B-
+NVDA,Hold,3.48,A-,A+,A+,D+,B-
+INTC,Hold,3.25,B-,A,A+,C,D+
+ORCL,Hold,3.30,B+,B+,A+,D,B-
+GOOGL,Hold,3.35,F,B+,A+,C,F
+META,Hold,3.40,F,B-,A+,B,C-
+AMZN,Strong Buy,4.87,D,A,A+,B+,C+
+TSLA,Hold,3.29,F,A-,A+,C,C+
+JPM,Hold,3.05,D-,C,F,C+,D+
+XOM,Strong Buy,4.97,D,C,A+,A-,B+
+JNJ,Hold,3.29,F,D-,A+,B,D-
+PFE,Hold,3.44,A-,F,A+,B,B
+KO,Hold,3.48,F,B+,A+,A,A
+
